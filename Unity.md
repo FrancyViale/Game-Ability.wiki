@@ -1,1 +1,1 @@
-fffddfaa
+Il nostro gioco è stato sviluppato con Unity, motore grafico multipiattaforma sviluppato da Unity Technologies, nella versione 2D. 
