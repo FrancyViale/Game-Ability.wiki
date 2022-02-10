@@ -1,4 +1,3 @@
-![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo2.png?raw=true)
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/Titolo2.png?raw=true)
 
 
