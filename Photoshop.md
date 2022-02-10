@@ -36,3 +36,9 @@ Il titolo è stato creato prima in due versioni, una con solamente la rana che a
 Il titolo con la rana sul cannone ci è sembrato perfetto, perché rappresenta nel modo migliore in cosa consiste il gioco: una rana che utilizza un cannone per ottenere il cibo, è stato perfezionato e ridisegnato in modo da ricordare un cartello di legno vecchio e rovinato.
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/Titolo2.png?raw=true)
+
+Ultimi ma non per importanza abbiamo realizzato i 4 cartelli più importati: lo start, il game over, il try again e il quit, disegnati sempre in modo da ricordare cartelli vecchi, rovinati e sopraffatti dalla natura. 
+ 
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Start.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/GameOver.png?raw=true) 
+
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Quit.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Try%20again.png?raw=true)
