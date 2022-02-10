@@ -5,5 +5,5 @@ Per l'ambientazione della palude e la creazione dei personaggi abbiamo utilizzat
 Photoshop è un programma utilizzato principalmente per la modifica delle immagini e delle fotografie, ma come in questo caso, può essere utilizzato anche per creare disegni. Esso dà la possibilità di adoperare una vasta gamma di strumenti (matita, gomma, timbro, ritaglia, sfuma, contagocce, ecc...) molto utili che semplificano e agevolano di molto il lavoro del disegnatore.
 Per disegnare a pixel abbiamo creato uno sfondo di 600 X 300 pixel nel quale siamo andati a disegnare a blocchi di 3 X 3 i vari elementi. Questo ci ha permesso di essere molto precisi e di dare un senso tridimensionale e rifinire con l'utilizzo di sfumature di colori diversi l'opera finale. 
 
-Ad esempio la rana, che è il personaggio principale del gioco, è stata creata in uno spazio di         pixel a blocchi 3 X 3, utilizzando 3 tinte di colori diversi e darle un'espressione simpatica.  
+Ad esempio la rana, che è il personaggio principale del gioco, è stata creata in uno spazio di         pixel a blocchi 3 X 3, utilizzando 3 tinte di colori diversi utili a darle un'espressione simpatica.  
 
