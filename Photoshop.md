@@ -32,3 +32,6 @@ Il designe ci sembrava fin troppo realistico e complicato, quindi è stato scart
 Il titolo è stato creato prima in due versioni, una con solamente la rana che allunga la lingua per staccare pixel dall'H di Hungry, invece la seconda presenta la rana sopra ad un cannone che spara una palla per spaccare i pixel.
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo1.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo2.png?raw=true)
+
+Scelto il titolo con la rana sul cannone, è stato perfezionato e disegnato in modo da ricordare un cartello di legno vecchio e rovinato.
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/Titolo2.png?raw=true)
