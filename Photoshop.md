@@ -18,3 +18,5 @@ Il cannone è uno degli elementi più importanti del gioco, perché è il mezzo 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/PallaDiCannone.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone2.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone3.png?raw=true)
 
 Abbiamo creato tre designe diversi, uno con il cannone normale, uno con una leva accanto e il terzo con la rana girata sopra di lui. Anche in questo caso però si è optato per il cannone normale così da affiancarlo più semplicemente alla rana sulla ninfea.
+
+Per far si che le ali sbattano per dimostrare che stiano volando si è dovuto creare due immagini a testa
