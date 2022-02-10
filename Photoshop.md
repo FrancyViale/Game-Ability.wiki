@@ -14,4 +14,5 @@ Ad esempio la rana, che è il personaggio principale del gioco, è stata creata 
 Volevamo aggiungerlo un copricapo ma il risultato non ci convinceva quindi abbiamo optato per una forma normale. L'idea iniziale era anche quella che fatto partire il gioco con la pressione del tasto "start" dovesse girarsi, ma anche in questo caso la forma non ci convinceva e quindi abbiamo optato per lasciarla costantemente girata verso il giocatore.
 
 Il cannone è uno degli elementi più importanti del gioco, perché è il mezzo con il quale bisogna colpire le mosche, quindi anche il suo aspetto, insieme alla palla di cannone, è molto importante. Anche questo essendo che deve essere solo poco più grande della rana, è stato realizzando in un foglio di lavoro 100 x 100 pixel utilizzando sempre la matita 3 x 3.
+
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/PallaDiCannone.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone2.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone3.png?raw=true)
