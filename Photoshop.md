@@ -33,6 +33,6 @@ Il titolo è stato creato prima in due versioni, una con solamente la rana che a
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo1.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo2.png?raw=true)
 
-Il titolo con la rana sul cannone ci è sembrato perfetto, perché rappresenta nel modo migliore in cosa consiste il gioco: una rana che utilizza un cannone per ottenere il cibo, è stato perfezionato e disegnato in modo da ricordare un cartello di legno vecchio e rovinato.
+Il titolo con la rana sul cannone ci è sembrato perfetto, perché rappresenta nel modo migliore in cosa consiste il gioco: una rana che utilizza un cannone per ottenere il cibo, è stato perfezionato e ridisegnato in modo da ricordare un cartello di legno vecchio e rovinato.
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/Titolo2.png?raw=true)
