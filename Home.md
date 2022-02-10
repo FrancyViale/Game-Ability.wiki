@@ -1,4 +1,4 @@
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/LOGO.png?raw=true)
 
 
-Abbiamo scelto il nome "Smile Makers" per rappresentare al meglio l'obbiettivo del progetto dai noi realizzato, stampare con un giochino un sorriso sul volto delle persone. Per la maggior parte della gente questo risulterà un videogioco alquanto semplice e da un certo punto di vista anche molto sciocco da giocare, ma per altri questo non è, come per esempio le persone soggette alla rara malattia della sclerosi multipla.
+Abbiamo scelto il nome "Smile Makers" per rappresentare al meglio l'obbiettivo del progetto dai noi realizzato, stampare con un giochino un sorriso sul volto delle persone. Per la maggior parte della gente questo risulterà un videogioco alquanto semplice e da un certo punto di vista anche molto sciocco da praticare, ma per altre persone non è solo questo, come ad esempio chi deve convivere con la invasiva malattia della sclerosi multipla.
