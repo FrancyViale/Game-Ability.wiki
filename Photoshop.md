@@ -28,3 +28,7 @@ Prima però si è dovuto scegliere la forma della mosca.
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Mosca.png?raw=true)
 
 Il designe ci sembrava fin troppo realistico e complicato, quindi è stato scartato.
+
+Il titolo è stato creato prima in due versioni, una con solamente la rana che allunga la lingua per staccare pixel dall'H di Hungry, invece la seconda presenta la rana sopra ad un cannone che spara una palla per spaccare i pixel.
+
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo1.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo2.png?raw=true)
