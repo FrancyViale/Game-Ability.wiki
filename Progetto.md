@@ -1,3 +1,9 @@
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo2.png?raw=true)
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/Titolo2.png?raw=true)
+
+
+
+
 
 Il nostro videogioco, "Hungry frog", è stato ideato per aiutare la riabilitazione degli arti superiori delle persone con difficoltà motorie.
 Il gioco consiste nel mir
