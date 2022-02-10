@@ -22,3 +22,7 @@ Abbiamo creato tre designe diversi, uno con il cannone normale, uno con una leva
 Per far si che le ali delle mosche e delle api sbattano volando si è dovuto creare due immagini a testa, una con le ali rivolte verso l'alto e una rivolte verso il basso.
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Moscherino.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/moschino%20Met%C3%A0.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Ape.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Ape%20Met%C3%A0.png?raw=true)
+Prima però si è dovuto scegliere la forma della mosca.
+
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Mosca.png?raw=true)
+Il designe ci sembrava fin troppo realistico e complicato, quindi è stato scartato.
