@@ -1,1 +1,1 @@
-![](Immagini/Quit.png)Welcome to the Game-Ability wiki!
+![](https://github.com/FrancyViale/Game-Ability/blob/main/LOGO.png?raw=true)
