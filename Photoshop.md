@@ -39,6 +39,6 @@ Il titolo con la rana sul cannone ci è sembrato perfetto, perché rappresenta n
 
 Ultimi ma non per importanza abbiamo realizzato i 4 cartelli più importati: lo start, il game over, il try again e il quit, disegnati sempre in modo da ricordare cartelli vecchi, rovinati e sopraffatti dalla natura. 
  
-![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Start.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/GameOver.png?raw=true) 
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure%202/Start.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure%202/GameOver.png?raw=true)
 
-![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Quit.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Try%20again.png?raw=true)
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure%202/Quit.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure%202/Try%20again.png?raw=true)
