@@ -34,4 +34,5 @@ Il titolo è stato creato prima in due versioni, una con solamente la rana che a
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo1.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Titolo2.png?raw=true)
 
 Scelto il titolo con la rana sul cannone, è stato perfezionato e disegnato in modo da ricordare un cartello di legno vecchio e rovinato.
+
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/Titolo2.png?raw=true)
