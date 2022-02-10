@@ -16,3 +16,5 @@ Volevamo aggiungerlo un copricapo ma il risultato non ci convinceva quindi abbia
 Il cannone è uno degli elementi più importanti del gioco, perché è il mezzo con il quale bisogna colpire le mosche, quindi anche il suo aspetto, insieme alla palla di cannone, è molto importante. Anche questo essendo che deve essere solo poco più grande della rana, è stato realizzando in un foglio di lavoro 100 x 100 pixel utilizzando sempre la matita 3 x 3.
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/PallaDiCannone.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone2.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Cannone3.png?raw=true)
+
+Abbiamo creato tre designe diversi, uno con il cannone normale, uno con una leva accanto e il terzo con la rana girata sopra di lui. Anche in questo caso però si è optato per il cannone normale così da affiancarlo più semplicemente alla rana sulla ninfea.
