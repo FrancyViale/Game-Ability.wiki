@@ -8,4 +8,4 @@ Per disegnare a pixel abbiamo creato uno sfondo di 600 X 300 pixel nel quale sia
 Ad esempio la rana, che è il personaggio principale del gioco, è stata creata in un foglio di disegno di grandezza 100 x 100 pixel a blocchi 3 X 3, utilizzando 3 tinte di colori diversi utili a darle un'espressione simpatica. Prima di ottenere la rana definitiva ci sono volute numerose prove del colore, della dimensione e dell'aspetto. 
 
 ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/RANA%20Fluo.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/RANA%20Scura.png?raw=true) ![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/RANA%202x2.png?raw=true)
-https://github.com/FrancyViale/Game-Ability/blob/main/Figure/RANONA%203x3.png?raw=true https://github.com/FrancyViale/Game-Ability/blob/main/Figure/Ranona%204x4.png?raw=true
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Figure/RANONA%203x3.png?raw=true) h![](ttps://github.com/FrancyViale/Game-Ability/blob/main/Figure/Ranona%204x4.png?raw=true)
