@@ -2,7 +2,7 @@
 
 Il nostro gioco è stato sviluppato con Unity, motore grafico multipiattaforma sviluppato da Unity Technologies, nella versione 2D. 
 
-
+![](https://github.com/FrancyViale/Game-Ability/blob/main/Immagini/visual%20studio.PNG?raw=true)
 
 Visual Studio Code è un editor di codice sorgente sviluppato da Microsoft per più sistemi operativi e si adatta a diversi linguaggi di programmazione.
 
